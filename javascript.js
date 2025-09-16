@@ -1,84 +1,115 @@
-//funcion maquina de escribir
-function MyName() {
+// JavaScript mejorado para un portfolio profesional
+
+// Función para el efecto de máquina de escribir
+function initTypewriter() {
     const app = document.getElementById('typewriter');
     if (app) {
         new Typewriter(app, {
             loop: true,
-            delay: 200,
-            cursor:""
+            delay: 100,
+            cursor: "",
+            deleteSpeed: 50
         })
         .typeString('CARLOS VLADISLAVIC')
+        .pauseFor(2000)
+        .deleteAll()
+        .typeString('SOFTWARE DEVELOPER')
         .pauseFor(2000)
         .start();
     }
 }
-document.addEventListener('DOMContentLoaded', MyName);
 
-
-// Capturar el botón y el menú
-document.addEventListener("DOMContentLoaded", () => {
+// Menú de navegación responsive
+function initNavigation() {
     const menuIcon = document.getElementById("menu-icon");
     const navList = document.getElementById("nav-list");
+    const navLinks = document.querySelectorAll(".nav-link");
 
     menuIcon.addEventListener("click", () => {
-        navList.classList.toggle("show");
+        navList.classList.toggle("active");
+        menuIcon.classList.toggle('bx-x');
     });
-});
 
-//ScroolReveal para los efectos
-const sr = ScrollReveal({
-    distance : '64px',
-    duration :2000,
-    delay : 450,
-    reset :true
-})
+    // Cerrar menú al hacer clic en un enlace
+    navLinks.forEach(link => {
+        link.addEventListener("click", () => {
+            navList.classList.remove("active");
+            menuIcon.classList.remove('bx-x');
+        });
+    });
+}
 
+// ScrollReveal para animaciones al hacer scroll
+function initScrollReveal() {
+    const sr = ScrollReveal({
+        distance: '64px',
+        duration: 1500,
+        delay: 200,
+        reset: false
+    });
 
-sr.reveal('.hero-text', {delay: 200, origin: 'top'})
-sr.reveal('.hero-img', {delay: 450, origin: 'top'})
-sr.reveal('.icons', {delay: 500, origin: 'left'})
-sr.reveal('.portfolio-item', {delay: 300, origin: 'right'})
-sr.reveal('.footer', {delay: 200, origin: 'top'})
+    sr.reveal('.hero-text', { origin: 'left', delay: 300 });
+    sr.reveal('.hero-img', { origin: 'right', delay: 500 });
+    sr.reveal('.about-content', { origin: 'bottom', delay: 300 });
+    sr.reveal('.skill-category', { origin: 'bottom', interval: 200 });
+    sr.reveal('.portfolio-item', { origin: 'bottom', interval: 200 });
+    sr.reveal('.contact-container', { origin: 'bottom', delay: 300 });
+}
 
+// Navegación suave al hacer clic en los enlaces
+function initSmoothScroll() {
+    document.querySelectorAll("a[href^='#']").forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute("href").substring(1);
+            const target = document.getElementById(targetId);
+            
+            if (target) {
+                const headerHeight = document.querySelector('header').offsetHeight;
+                const targetPosition = target.offsetTop - headerHeight;
+                
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: "smooth"
+                });
+            }
+        });
+    });
+}
 
+// Cambiar estilo del header al hacer scroll
+function initHeaderScroll() {
+    const header = document.querySelector('header');
+    const backToTop = document.createElement('div');
+    backToTop.classList.add('back-to-top');
+    backToTop.innerHTML = '<i class="ri-arrow-up-line"></i>';
+    document.body.appendChild(backToTop);
 
-// funcion para el movimiento del scrool
-document.querySelectorAll("a[href^='#']").forEach(function (anchor) {
-    anchor.addEventListener("click", function (e) {
-        e.preventDefault();
-        const targetId = anchor.getAttribute("href").substring(1);
-        const target = document.getElementById(targetId);
-        const headerHeight = document.querySelector('header').offsetHeight;
-
-        if (targetId === "home") {
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 100) {
+            header.classList.add('scrolled');
+            backToTop.classList.add('active');
         } else {
-            const targetPosition = target.offsetTop - headerHeight;
-            window.scrollTo({
-                top: targetPosition,
-                behavior: "smooth"
-            });
-        }
-
-        // Cerrar menú hamburguesa siempre después de hacer clic
-        const navlist = document.getElementById('nav-list');
-        if (navlist.classList.contains('show')) {
-            navlist.classList.remove('show');
+            header.classList.remove('scrolled');
+            backToTop.classList.remove('active');
         }
     });
-});
 
-//funcion llamado de api para mostrar el clima 
-const temperature = document.querySelector(".tem");
-const summary = document.querySelector(".summary");
-const loc = document.querySelector(".location");
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+}
 
-const API_KEY = "550f7276f1afa4b5d83e52bc4fcd3f91";
+// Función para obtener y mostrar el clima
+function initWeatherWidget() {
+    const temperature = document.querySelector(".tem");
+    const summary = document.querySelector(".summary");
+    const loc = document.querySelector(".location");
+    const API_KEY = "550f7276f1afa4b5d83e52bc4fcd3f91";
 
-window.addEventListener("load", async () => {
     if (!navigator.geolocation) {
         console.error("Geolocalización no es soportada por este navegador.");
         return;
@@ -89,40 +120,65 @@ window.addEventListener("load", async () => {
         await fetchWeatherData(lat, lon);
     }, (error) => {
         console.error("Error obteniendo ubicación:", error);
+        // Valores por defecto en caso de error
+        temperature.textContent = "24°C";
+        summary.textContent = "Sunny";
+        loc.textContent = "Buenos Aires, AR";
     });
-});
 
-async function fetchWeatherData(lat, lon) {
-    try {
-        const response = await fetch(
-            `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${API_KEY}`
-        );
-        
-        if (!response.ok) throw new Error("Error al obtener datos del clima");
+    async function fetchWeatherData(lat, lon) {
+        try {
+            const response = await fetch(
+                `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${API_KEY}&units=metric&lang=en`
+            );
+            
+            if (!response.ok) throw new Error("Error al obtener datos del clima");
 
-        const data = await response.json();
-        updateWeatherUI(data);
-    } catch (error) {
-        console.error(error.message);
+            const data = await response.json();
+            updateWeatherUI(data);
+        } catch (error) {
+            console.error(error.message);
+        }
+    }
+
+    function updateWeatherUI(data) {
+        const { temp } = data.main;
+        const { description } = data.weather[0];
+        const { name, sys: { country } } = data;
+
+        temperature.textContent = `${Math.round(temp)}°C`;
+        summary.textContent = capitalizeFirstLetter(description);
+        loc.textContent = `${name}, ${country}`;
+    }
+
+    function capitalizeFirstLetter(string) {
+        return string.charAt(0).toUpperCase() + string.slice(1);
     }
 }
 
-function updateWeatherUI(data) {
-    const { temp } = data.main;
-    const { description } = data.weather[0];
-    const { name, sys: { country } } = data;
-
-    temperature.textContent = `${kelvinToCelsius(temp)}°C`;
-    summary.textContent = capitalizeFirstLetter(description);
-    loc.textContent = `${name}, ${country}`;
+// Validación del formulario de contacto
+function initContactForm() {
+    const contactForm = document.getElementById('contact-form');
+    
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Aquí iría la lógica para enviar el formulario
+            // Por ahora, mostraremos una alerta de éxito
+            alert('Thank you for your message! I will get back to you soon.');
+            contactForm.reset();
+        });
+    }
 }
 
-function kelvinToCelsius(kelvin) {
-    return Math.round(kelvin - 273.15);
-}
-
-function capitalizeFirstLetter(string) {
-    return string.charAt(0).toUpperCase() + string.slice(1);
-}
-
-
+// Inicializar todas las funciones cuando el DOM esté listo
+document.addEventListener('DOMContentLoaded', () => {
+    initTypewriter();
+    initNavigation();
+    initScrollReveal();
+    initSmoothScroll();
+    initHeaderScroll();
+    initWeatherWidget();
+    initContactForm();
+});
