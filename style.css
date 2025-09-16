@@ -136,9 +136,12 @@ header.scrolled {
     line-height: 1.2;
     margin-bottom: 1.5rem;
     background: linear-gradient(45deg, var(--text-color), var(--accent-color));
-    -webkit-background-clip: text;
+    background-clip: text;              /* estándar */
+    -webkit-background-clip: text;      /* para Chrome, Safari, Edge */
     -webkit-text-fill-color: transparent;
+    color: transparent;                 /* fallback para Firefox y otros */
 }
+
 
 .hero-text h4 {
     font-size: 1.5rem;
