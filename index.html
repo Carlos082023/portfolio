@@ -1,393 +1,427 @@
 <!DOCTYPE html>
-< lang="es">
+<lang="es">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carlos Vladislavic | Software Developer</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
-        rel="stylesheet">
-    <!-- Nuevas fuentes para un aspecto más profesional -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Carlos Vladislavic | Software Developer</title>
+        <link rel="stylesheet" href="style.css">
+        <!-- Icons -->
+        <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+            rel="stylesheet">
+        <!-- Nuevas fuentes para un aspecto más profesional -->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+    </head>
 
-<body>
+    <body>
 
-    <header>
-        <div class="climate">
-            <div class="tem"></div>
-            <div class="summary"></div>
-            <div class="location"></div>
-        </div>
-        <div class='bx bx-menu' id="menu-icon"></div>
-        <ul class="nav-list" id="nav-list">
-            <li><a href="#home" class="nav-link">Home</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-    </header>
-
-    <section class="hero" id="home">
-        <div class="hero-text">
-            <h5>Hello👋, I am</h5>
-            <h1 id="typewriter"></h1>
-            <h4>Software Developer</h4>
-            <p>Recently graduated from UCES, I obtained my degree in Programming Technical Studies. Passionate about creating efficient and scalable solutions.</p>
-            <a href="_cv carlos.pdf" class="download" target="_blank">Download CV<i class='bx bx-download'></i></a>
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/carlos-vladislavic/" target="_blank" rel="noopener noreferrer"
-                    title="LinkedIn">
-                    <i class="ri-linkedin-box-fill"></i>
-                </a>
-                <a href="https://github.com/Carlos082023" target="_blank" rel="noopener noreferrer" title="GitHub">
-                    <i class="ri-github-fill"></i>
-                </a>
-                <a href="mailto:carlosvladislavic@gmail.com?subject=Me quiero contactar" title="Email">
-                    <i class="ri-mail-line"></i>
-                </a>
+        <header>
+            <div class="climate">
+                <div class="tem"></div>
+                <div class="summary"></div>
+                <div class="location"></div>
             </div>
-        </div>
-        <div class="hero-img">
-            <img src="assets/img/foto_cv-fondo (1).png" alt="Carlos Vladislavic - Software Developer">
-            <div class="hero-img-bg"></div>
-        </div>
-    </section>
+            <div class='bx bx-menu' id="menu-icon"></div>
+            <ul class="nav-list" id="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </header>
 
-    <section id="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Hello! I'm Carlos Vladislavic, a passionate programmer who graduated in Programming Technical Studies from
-                        the University of Business and Social Sciences (UCES). Although I'm just starting my journey in the
-                        programming world, I strive to learn and apply my knowledge to create effective and efficient solutions.</p>
-                    <p>My focus is on backend development, but I also have a strong curiosity to explore other aspects of software
-                        development, such as databases and programming in general. My goal is to keep growing as a professional and
-                        build applications that truly make a difference.</p>
-                </div>
-                <div class="about-text">
-                    <p>I love working and learning every day to refine my skills. Additionally, I have a particular interest in
-                        creating web portfolios and systems that allow users to access exclusive content, something I consider
-                        essential in today's environment.</p>
-                    <h3>Why am I passionate about programming?</h3>
-                    <p>Programming allows me to combine logic, creativity, and problem-solving. Each project is a new challenge that
-                        motivates me to continuously improve and stay up to date with the latest technologies. My goal is to use my
-                        skills to contribute to dynamic teams and innovative projects.</p>
-                </div>
-            </div>
-            <div class="about-cta">
-                <button onclick="document.getElementById('skills').scrollIntoView({behavior: 'smooth'});">View Skills</button>
-                <a href="#contact" class="cta-button">Get in Touch</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills">
-        <div class="container">
-            <h2>Technical Skills</h2>
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3>Languages</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <img src="assets/img/python.png" alt="Python">
-                            <p>Python</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/java.png" alt="Java">
-                            <p>Java</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/JS.png" alt="JavaScript">
-                            <p>JavaScript</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/Go.png" alt="Go">
-                            <p>Go</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/C++.png" alt="C++">
-                            <p>C++</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Web Development</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <img src="assets/img/html.png" alt="HTML">
-                            <p>HTML</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/css.png" alt="CSS">
-                            <p>CSS</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/react.png" alt="React">
-                            <p>React</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/springboot.jpeg" alt="Spring Boot">
-                            <p>Spring Boot</p>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Databases & Tools</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <img src="assets/img/postgres-logo.png" alt="PostgreSQL">
-                            <p>PostgreSQL</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/data-base.png" alt="Database">
-                            <p>Database Design</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/android.png" alt="Android Studio">
-                            <p>Android Studio</p>
-                        </div>
-                        <div class="skill-item">
-                            <img src="assets/img/github.png" alt="Git">
-                            <p>GitHub</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="portfolio">
-        <div class="container">
-            <h2>My Projects</h2>
-            <div class="portfolio-container">
-                <div class="portfolio-item">
-                    <div class="portfolio-img">
-                        <img src="assets/img/cartas-amor.png" alt="Cartas de Amor Project">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-links">
-                                <a href="https://github.com/Carlos082023/cartas-de-amor" target="_blank"><i class="ri-github-fill"></i></a>
-                                <a href="https://tucartadeamor.netlify.app/" target="_blank"><i class="ri-external-link-fill"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Cartas de Amor</h3>
-                        <p>A web application for creating and sharing personalized love letters with beautiful templates.</p>
-                        <div class="portfolio-tech">
-                            <span>HTML</span>
-                            <span>React</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item">
-                    <div class="portfolio-img">
-                        <img src="assets/img/clima.png" alt="Weather App">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-links">
-                                <a href="https://github.com/Carlos082023/consulta-clima" target="_blank"><i class="ri-github-fill"></i></a>
-                                <a href="https://clima-app-vladis.netlify.app/" target="_blank"><i class="ri-external-link-fill"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Weather Application</h3>
-                        <p>Real-time weather forecasting application with location detection and 5-day forecast.</p>
-                        <div class="portfolio-tech">
-                            <span>JavaScript</span>
-                            <span>API Integration</span>
-                            <span>CSS</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item">
-                    <div class="portfolio-img">
-                        <img src="assets/img/resto.png" alt="Restaurant System">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-links">
-                                <a href="https://github.com/Carlos082023/proyecto-restaurant" target="_blank"><i class="ri-github-fill"></i></a>
-                                <a href="https://restogroup2.netlify.app/index.html" target="_blank"><i class="ri-external-link-fill"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Restaurant Management</h3>
-                        <p>Responsive restaurant website showcasing menu, location, and contact information.</p>
-                        <div class="portfolio-tech">
-                            <span>Html</span>
-                            <span>JavaScript</span>
-                            <span>Css</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item">
-                    <div class="portfolio-img">
-                        <img src="assets/img/tweetify.png" alt="Tweetify App">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-links">
-                                <a href="https://github.com/Carlos082023/tweetify" target="_blank"><i class="ri-github-fill"></i></a>
-                                <a href="#"><i class="ri-external-link-fill"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Tweetify</h3>
-                        <p>A social media application inspired by Twitter with real-time updates.</p>
-                        <div class="portfolio-tech">
-                            <span>Html</span>
-                            <span>JavaScript</span>
-                            <span>Css</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-img">
-                        <img src="assets/img/luxstore.png" alt="luxstore tienda online">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-links">
-                                <a href="https://github.com/Carlos082023/luxstore" target="_blank"><i class="ri-github-fill"></i></a>
-                                <a href="https://www.luxstoreok.com/" target="_blank"><i class="ri-external-link-fill"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>Luxstoreok</h3>
-                        <p>E-commerce platform for mobile phones and perfumes, featuring Mercado Pago payment integration.</p>
-                        <div class="portfolio-tech">
-                            <span>React</span>
-                            <span>Node.js</span>
-                            <span>MongoDB</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-img">
-                        <img src="assets/img/Merakitranzas.png" alt="luxstore tienda online">
-                        <div class="portfolio-overlay">
-                            <div class="portfolio-links">
-                                <a href="https://github.com/Carlos082023/meraki-trenzas" target="_blank"><i class="ri-github-fill"></i></a>
-                                <a href="https://merakitrenzas.netlify.app/" target="_blank"><i class="ri-external-link-fill"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="portfolio-info">
-                        <h3>MerakiTrenzas</h3>
-                        <p>E-commerce platform for mobile phones and perfumes, featuring Mercado Pago payment integration.</p>
-                        <div class="portfolio-tech">
-                            <span>Html</span>
-                            <span>javascript</span>
-                            <span>Css</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="portfolio-cta">
-                <a href="https://github.com/Carlos082023" target="_blank" class="cta-button">View More on GitHub</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p class="contact-subtitle">I'm currently available for freelance work and new opportunities. If you have a project that you want to get started or think you need my help with something, then get in touch.</p>
-            
-            <div class="contact-container">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="ri-map-pin-line"></i>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Florida Oeste, Vicente Lopez, Argentina</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="ri-mail-line"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <p><a href="mailto:carlosvladislavic@gmail.com">carlosvladislavic@gmail.com</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <h5>Hello👋, I am</h5>
+                <h1 id="typewriter"></h1>
+                <h4>Software Developer</h4>
+                <p>Graduated in December 2023 as a Programming Technician from UCES. Currently strengthening my skills
+                    through the CUI (Level 4) while building real-world experience with personal projects and freelance
+                    work. Passionate about software development and creating efficient, scalable solutions. Actively
+                    seeking my first professional opportunity in the tech industry.</p>
+                <a href="CVmejorado.pdf" class="download" target="_blank">Download CV<i class='bx bx-download'></i></a>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/carlos-vladislavic/" target="_blank" rel="noopener noreferrer"
+                        title="LinkedIn">
                         <i class="ri-linkedin-box-fill"></i>
-                        <div>
-                            <h4>LinkedIn</h4>
-                            <p><a href="https://www.linkedin.com/in/carlos-vladislavic/" target="_blank">Carlos Vladislavic</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
+                    </a>
+                    <a href="https://github.com/Carlos082023" target="_blank" rel="noopener noreferrer" title="GitHub">
                         <i class="ri-github-fill"></i>
-                        <div>
-                            <h4>GitHub</h4>
-                            <p><a href="https://github.com/Carlos082023" target="_blank">Carlos082023</a></p>
+                    </a>
+                    <a href="mailto:carlosvladislavic@gmail.com?subject=Me quiero contactar" title="Email">
+                        <i class="ri-mail-line"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="assets/img/foto_cv-fondo (1).png" alt="Carlos Vladislavic - Software Developer">
+                <div class="hero-img-bg"></div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hello! I'm Carlos Vladislavic, a passionate programmer who graduated in Programming Technical
+                            Studies from
+                            the University of Business and Social Sciences (UCES). Although I'm just starting my journey
+                            in the
+                            programming world, I strive to learn and apply my knowledge to create effective and
+                            efficient solutions.</p>
+                        <p>I’m curious about different areas of software development, especially databases, web systems,
+                            and tools that
+                            bring real value to people. My goal is to keep growing as a professional and build
+                            applications that make a
+                            difference.</p>
+                    </div>
+                    <div class="about-text">
+                        <p>I love working and learning every day to refine my skills. I also enjoy creating web
+                            portfolios and systems
+                            that give users access to exclusive content, something I consider essential in today's
+                            environment.</p>
+                        <h3>Why am I passionate about programming?</h3>
+                        <p>Programming allows me to combine logic, creativity, and problem-solving. Each project is a
+                            new challenge that
+                            motivates me to continuously improve and stay up to date with the latest technologies. My
+                            goal is to use my
+                            skills to contribute to dynamic teams and innovative projects.</p>
+                    </div>
+                </div>
+
+                <div class="about-cta">
+                    <button onclick="document.getElementById('skills').scrollIntoView({behavior: 'smooth'});">View
+                        Skills</button>
+                    <a href="#contact" class="cta-button">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <h2>Technical Skills</h2>
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3>Languages</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <img src="assets/img/python.png" alt="Python">
+                                <p>Python</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/java.png" alt="Java">
+                                <p>Java</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/JS.png" alt="JavaScript">
+                                <p>JavaScript</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/Go.png" alt="Go">
+                                <p>Go</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/C++.png" alt="C++">
+                                <p>C++</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Web Development</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <img src="assets/img/html.png" alt="HTML">
+                                <p>HTML</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/css.png" alt="CSS">
+                                <p>CSS</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/react.png" alt="React">
+                                <p>React</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/springboot.jpeg" alt="Spring Boot">
+                                <p>Spring Boot</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Databases & Tools</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <img src="assets/img/postgres-logo.png" alt="PostgreSQL">
+                                <p>PostgreSQL</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/data-base.png" alt="Database">
+                                <p>Database Design</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/android.png" alt="Android Studio">
+                                <p>Android Studio</p>
+                            </div>
+                            <div class="skill-item">
+                                <img src="assets/img/github.png" alt="Git">
+                                <p>GitHub</p>
+                            </div>
                         </div>
                     </div>
                 </div>
-                
-                <form class="contact-form" id="contact-form">
-                    <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" placeholder="Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Your Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="cta-button">Send Message</button>
-                </form>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <h3>Carlos Vladislavic</h3>
-                    <p>Software Developer</p>
+        <section id="portfolio">
+            <div class="container">
+                <h2>My Projects</h2>
+                <div class="portfolio-container">
+                    <div class="portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="assets/img/cartas.png" alt="Cartas de Amor Project">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-links">
+                                    <a href="https://github.com/Carlos082023/generadorDeCartas" target="_blank"><i
+                                            class="ri-github-fill"></i></a>
+                                    <a href="https://cartaslucia.netlify.app/" target="_blank"><i
+                                            class="ri-external-link-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Cartas de Amor</h3>
+                            <p>A web application for creating and sharing personalized love letters with beautiful
+                                templates.</p>
+                            <div class="portfolio-tech">
+                                <span>HTML</span>
+                                <span>React</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="assets/img/clima.png" alt="Weather App">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-links">
+                                    <a href="https://github.com/Carlos082023/consulta-clima" target="_blank"><i
+                                            class="ri-github-fill"></i></a>
+                                    <a href="https://clima-app-vladis.netlify.app/" target="_blank"><i
+                                            class="ri-external-link-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Weather Application</h3>
+                            <p>Real-time weather forecasting application with location detection and 5-day forecast.</p>
+                            <div class="portfolio-tech">
+                                <span>JavaScript</span>
+                                <span>API Integration</span>
+                                <span>CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="assets/img/resto.png" alt="Restaurant System">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-links">
+                                    <a href="https://github.com/Carlos082023/proyecto-restaurant" target="_blank"><i
+                                            class="ri-github-fill"></i></a>
+                                    <a href="https://restogroup2.netlify.app/index.html" target="_blank"><i
+                                            class="ri-external-link-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Restaurant Management</h3>
+                            <p>Responsive restaurant website showcasing menu, location, and contact information.</p>
+                            <div class="portfolio-tech">
+                                <span>Html</span>
+                                <span>JavaScript</span>
+                                <span>Css</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="assets/img/tweetify.png" alt="Tweetify App">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-links">
+                                    <a href="https://github.com/Carlos082023/Red-social" target="_blank"><i
+                                            class="ri-github-fill"></i></a>
+                                    <a href="https://tweetifyok.netlify.app/"><i class="ri-external-link-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Tweetify</h3>
+                            <p>A social media application inspired by Twitter with real-time updates.</p>
+                            <div class="portfolio-tech">
+                                <span>Html</span>
+                                <span>JavaScript</span>
+                                <span>Css</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="assets/img/luxstore.png" alt="luxstore tienda online">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-links">
+                                    <a href="https://github.com/Carlos082023/luxstore" target="_blank"><i
+                                            class="ri-github-fill"></i></a>
+                                    <a href="https://www.luxstoreok.com/" target="_blank"><i
+                                            class="ri-external-link-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Luxstoreok</h3>
+                            <p>E-commerce platform for mobile phones and perfumes, featuring Mercado Pago payment
+                                integration.</p>
+                            <div class="portfolio-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-img">
+                            <img src="assets/img/Merakitranzas.png" alt="luxstore tienda online">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-links">
+                                    <a href="https://github.com/Carlos082023/meraki-trenzas" target="_blank"><i
+                                            class="ri-github-fill"></i></a>
+                                    <a href="https://merakitrenzas.netlify.app/" target="_blank"><i
+                                            class="ri-external-link-fill"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>MerakiTrenzas</h3>
+                            <p>Portfolio showcasing creative hair braiding styles, with WhatsApp contact buttons and a contact form for easy bookings.</p>
+                            <div class="portfolio-tech">
+                                <span>Html</span>
+                                <span>javascript</span>
+                                <span>Css</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#portfolio">Projects</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-social">
-                    <a href="https://www.linkedin.com/in/carlos-vladislavic/" target="_blank"><i class="ri-linkedin-box-fill"></i></a>
-                    <a href="https://github.com/Carlos082023" target="_blank"><i class="ri-github-fill"></i></a>
-                    <a href="mailto:carlosvladislavic@gmail.com"><i class="ri-mail-line"></i></a>
+
+                <div class="portfolio-cta">
+                    <a href="https://github.com/Carlos082023" target="_blank" class="cta-button">View More on GitHub</a>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Carlos Vladislavic. All rights reserved.</p>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p class="contact-subtitle">I'm currently available for freelance work and new opportunities. If you
+                    have a project that you want to get started or think you need my help with something, then get in
+                    touch.</p>
+
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="ri-map-pin-line"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Florida Oeste, Vicente Lopez, Argentina</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="ri-mail-line"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:carlosvladislavic@gmail.com">carlosvladislavic@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="ri-linkedin-box-fill"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p><a href="https://www.linkedin.com/in/carlos-vladislavic/" target="_blank">Carlos
+                                        Vladislavic</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="ri-github-fill"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p><a href="https://github.com/Carlos082023" target="_blank">Carlos082023</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="user_name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="user_email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                </div>
             </div>
-        </div>
-    </footer>
+        </section>
 
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
-    <script src="javascript.js"></script>
-</body>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <h3>Carlos Vladislavic</h3>
+                        <p>Software Developer</p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#portfolio">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.linkedin.com/in/carlos-vladislavic/" target="_blank"><i
+                                class="ri-linkedin-box-fill"></i></a>
+                        <a href="https://github.com/Carlos082023" target="_blank"><i class="ri-github-fill"></i></a>
+                        <a href="mailto:carlosvladislavic@gmail.com"><i class="ri-mail-line"></i></a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 Carlos Vladislavic. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
 
-</html>
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="javascript.js"></script>
+
+    </body>
+
+    </html>

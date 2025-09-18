@@ -57,6 +57,7 @@ header {
 header.scrolled {
     padding: 10px 5%;
     box-shadow: var(--shadow);
+
 }
 
 .climate {
@@ -194,6 +195,7 @@ header.scrolled {
     height: 380px;
     border-radius: 50%;
     object-fit: cover;
+    object-position: top center;
     position: relative;
     z-index: 2;
     transition: var(--transition);
