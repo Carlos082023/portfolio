@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carlosvladislavic.netlify.app/sitemap.xml

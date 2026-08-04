@@ -1,57 +1,74 @@
-// Función para el efecto de máquina de escribir
-function initTypewriter() {
-  const app = document.getElementById("typewriter");
-  if (app) {
-    new Typewriter(app, {
-      loop: true,
-      delay: 100,
-      cursor: "",
-      deleteSpeed: 50,
-    })
-      .typeString("CARLOS VLADISLAVIC")
-      .pauseFor(2000)
-      .deleteAll()
-      .typeString("SOFTWARE DEVELOPER")
-      .pauseFor(2000)
-      .start();
-  }
-}
-
-// Menú de navegación responsive
 function initNavigation() {
-  const menuIcon = document.getElementById("menu-icon");
+  const menuButton = document.getElementById("menu-button");
   const navList = document.getElementById("nav-list");
   const navLinks = document.querySelectorAll(".nav-link");
 
-  menuIcon.addEventListener("click", () => {
-    navList.classList.toggle("active");
-    menuIcon.classList.toggle("bx-x");
+  if (!menuButton || !navList) {
+    return;
+  }
+
+  function openMenu() {
+    navList.classList.add("active");
+    menuButton.setAttribute("aria-expanded", "true");
+    menuButton.setAttribute("aria-label", "Cerrar menú");
+    document.body.classList.add("menu-open");
+  }
+
+  function closeMenu() {
+    navList.classList.remove("active");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Abrir menú");
+    document.body.classList.remove("menu-open");
+  }
+
+  menuButton.addEventListener("click", () => {
+    const isOpen = navList.classList.contains("active");
+
+    if (isOpen) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
   });
 
-  // Cerrar menú al hacer clic en un enlace
   navLinks.forEach((link) => {
-    link.addEventListener("click", () => {
-      navList.classList.remove("active");
-      menuIcon.classList.remove("bx-x");
-    });
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 992) {
+      closeMenu();
+    }
   });
 }
 
-// ScrollReveal para animaciones al hacer scroll
+// Animaciones suaves al hacer scroll
 function initScrollReveal() {
+  if (typeof ScrollReveal === "undefined") return;
+
   const sr = ScrollReveal({
-    distance: "64px",
-    duration: 1500,
-    delay: 200,
+    distance: "42px",
+    duration: 900,
+    delay: 100,
     reset: false,
+    viewFactor: 0.12,
   });
 
-  sr.reveal(".hero-text", { origin: "left", delay: 300 });
-  sr.reveal(".hero-img", { origin: "right", delay: 500 });
-  sr.reveal(".about-content", { origin: "bottom", delay: 300 });
-  sr.reveal(".skill-category", { origin: "bottom", interval: 200 });
-  sr.reveal(".portfolio-item", { origin: "bottom", interval: 200 });
-  sr.reveal(".contact-container", { origin: "bottom", delay: 300 });
+  sr.reveal(".hero-text", { origin: "left" });
+  sr.reveal(".hero-visual", { origin: "right", delay: 180 });
+  sr.reveal(".section-header", { origin: "bottom" });
+  sr.reveal(".about-description", { origin: "left" });
+  sr.reveal(".about-card", { origin: "bottom", interval: 100 });
+  sr.reveal(".skills-panel", { origin: "bottom", interval: 100 });
+  sr.reveal(".featured-project", { origin: "bottom", interval: 130 });
+  sr.reveal(".other-project-card", { origin: "bottom", interval: 100 });
+  sr.reveal(".contact-container", { origin: "bottom" });
 }
 
 // Navegación suave al hacer clic en los enlaces
@@ -78,9 +95,11 @@ function initSmoothScroll() {
 // Cambiar estilo del header al hacer scroll
 function initHeaderScroll() {
   const header = document.querySelector("header");
-  const backToTop = document.createElement("div");
+  const backToTop = document.createElement("button");
+  backToTop.type = "button";
   backToTop.classList.add("back-to-top");
-  backToTop.innerHTML = '<i class="ri-arrow-up-line"></i>';
+  backToTop.setAttribute("aria-label", "Volver al inicio");
+  backToTop.innerHTML = '<i class="ri-arrow-up-line" aria-hidden="true"></i>';
   document.body.appendChild(backToTop);
 
   window.addEventListener("scroll", () => {
@@ -101,67 +120,8 @@ function initHeaderScroll() {
   });
 }
 
-// Función para obtener y mostrar el clima
-function initWeatherWidget() {
-  const temperature = document.querySelector(".tem");
-  const summary = document.querySelector(".summary");
-  const loc = document.querySelector(".location");
-  const API_KEY = "550f7276f1afa4b5d83e52bc4fcd3f91";
-
-  if (!navigator.geolocation) {
-    console.error("Geolocalización no es soportada por este navegador.");
-    return;
-  }
-
-  navigator.geolocation.getCurrentPosition(
-    async (position) => {
-      const { latitude: lat, longitude: lon } = position.coords;
-      await fetchWeatherData(lat, lon);
-    },
-    (error) => {
-      console.error("Error obteniendo ubicación:", error);
-      // Valores por defecto en caso de error
-      temperature.textContent = "24°C";
-      summary.textContent = "Sunny";
-      loc.textContent = "Buenos Aires, AR";
-    }
-  );
-
-  async function fetchWeatherData(lat, lon) {
-    try {
-      const response = await fetch(
-        `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${API_KEY}&units=metric&lang=en`
-      );
-
-      if (!response.ok) throw new Error("Error al obtener datos del clima");
-
-      const data = await response.json();
-      updateWeatherUI(data);
-    } catch (error) {
-      console.error(error.message);
-    }
-  }
-
-  function updateWeatherUI(data) {
-    const { temp } = data.main;
-    const { description } = data.weather[0];
-    const {
-      name,
-      sys: { country },
-    } = data;
-
-    temperature.textContent = `${Math.round(temp)}°C`;
-    summary.textContent = capitalizeFirstLetter(description);
-    loc.textContent = `${name}, ${country}`;
-  }
-
-  function capitalizeFirstLetter(string) {
-    return string.charAt(0).toUpperCase() + string.slice(1);
-  }
-}
-
 (function () {
-  emailjs.init("sKGdD6UVIT--U0rqI"); 
+  emailjs.init("sKGdD6UVIT--U0rqI");
 })();
 
 // Función para manejar el formulario de contacto
@@ -211,7 +171,8 @@ function initContactForm() {
     });
 
     // Enviar email usando EmailJS
-    emailjs.sendForm("service_q4nzs6h", "template_xt8yxkb", contactForm)
+    emailjs
+      .sendForm("service_q4nzs6h", "template_xt8yxkb", contactForm)
       .then(() => {
         Swal.fire({
           icon: "success",
@@ -222,24 +183,26 @@ function initContactForm() {
         contactForm.reset();
       })
       .catch((error) => {
+        console.log("===== EMAILJS ERROR =====");
+        console.log(error);
+        console.log("status:", error?.status);
+        console.log("text:", error?.text);
+        console.log("message:", error?.message);
+
         Swal.fire({
           icon: "error",
-          title: "Oops...",
-          text: "No se pudo enviar el mensaje. Intenta más tarde.",
-          confirmButtonColor: "#d33",
+          title: "Error",
+          text: error?.text || error?.message || "Error desconocido",
         });
-        console.error("EmailJS error:", error);
       });
   });
 }
 
 // Inicializar todas las funciones cuando el DOM esté listo
 document.addEventListener("DOMContentLoaded", () => {
-  initTypewriter();
   initNavigation();
   initScrollReveal();
   initSmoothScroll();
   initHeaderScroll();
-  initWeatherWidget();
   initContactForm();
 });

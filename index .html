@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Carlos Vladislavic | Desarrollador Full Stack</title>
+
+  <meta
+    name="description"
+    content="Portfolio de Carlos Vladislavic, desarrollador Full Stack especializado en React, Node.js, Express y MongoDB. Proyectos web orientados a resolver problemas reales."
+  />
+  <meta name="author" content="Carlos Vladislavic" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta name="color-scheme" content="dark" />
+
+  <link rel="canonical" href="https://carlosvladislavic.netlify.app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:title" content="Carlos Vladislavic | Desarrollador Full Stack" />
+  <meta
+    property="og:description"
+    content="Desarrollador Full Stack especializado en React, Node.js y MongoDB. Conocé mis proyectos y experiencia."
+  />
+  <meta property="og:url" content="https://carlosvladislavic.netlify.app/" />
+  <meta property="og:site_name" content="Portfolio de Carlos Vladislavic" />
+  <meta
+    property="og:image"
+    content="https://carlosvladislavic.netlify.app/assets/img/portfolio-preview.webp"
+  />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Carlos Vladislavic | Desarrollador Full Stack" />
+  <meta
+    name="twitter:description"
+    content="Portfolio profesional de Carlos Vladislavic. Proyectos Full Stack con React, Node.js y MongoDB."
+  />
+  <meta
+    name="twitter:image"
+    content="https://carlosvladislavic.netlify.app/assets/img/portfolio-preview.webp"
+  />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Carlos Vladislavic",
+  "url": "https://carlosvladislavic.netlify.app/",
+  "image": "https://carlosvladislavic.netlify.app/assets/img/portfolio-preview.webp",
+  "jobTitle": "Desarrollador Full Stack",
+  "email": "mailto:carlosvladislavic@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Vicente López",
+    "addressRegion": "Buenos Aires",
+    "addressCountry": "AR"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad de Ciencias Empresariales y Sociales (UCES)"
+  },
+  "knowsAbout": [
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "JavaScript",
+    "APIs REST",
+    "Desarrollo web"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/carlos-vladislavic/",
+    "https://github.com/Carlos082023"
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <header id="header">
+    <a href="#home" class="brand" aria-label="Ir al inicio">
+      <span class="brand-symbol">&lt;CV /&gt;</span>
+      <span class="brand-name">Carlos Vladislavic</span>
+    </a>
+
+    <button
+      class="menu-button"
+      id="menu-button"
+      type="button"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="nav-list"
+    >
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+    </button>
+
+    <nav aria-label="Navegación principal">
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#home" class="nav-link">Inicio</a></li>
+        <li><a href="#about" class="nav-link">Sobre mí</a></li>
+        <li><a href="#skills" class="nav-link">Tecnologías</a></li>
+        <li><a href="#portfolio" class="nav-link">Proyectos</a></li>
+        <li><a href="#contact" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-text">
+          <span class="hero-eyebrow">Disponible para nuevos desafíos</span>
+
+          <h1>
+            Hola, soy
+            <span>Carlos Vladislavic</span>
+          </h1>
+
+          <h2>Desarrollador Full Stack</h2>
+
+          <p>
+            Desarrollo aplicaciones web modernas con React, Node.js, Express y
+            MongoDB. Creo productos funcionales, escalables y orientados a
+            resolver necesidades reales.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="button button-primary">
+              Ver proyectos
+              <i class="ri-arrow-right-line"></i>
+            </a>
+
+            <a
+              href="CVmejorado.pdf"
+              class="button button-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Descargar CV
+              <i class="ri-download-line"></i>
+            </a>
+          </div>
+
+          <div class="hero-tech" aria-label="Tecnologías principales">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>MongoDB</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="hero-socials">
+            <a
+              href="https://www.linkedin.com/in/carlos-vladislavic/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn de Carlos Vladislavic"
+            >
+              <i class="ri-linkedin-fill"></i>
+            </a>
+
+            <a
+              href="https://github.com/Carlos082023"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub de Carlos Vladislavic"
+            >
+              <i class="ri-github-fill"></i>
+            </a>
+
+            <a
+              href="mailto:carlosvladislavic@gmail.com"
+              aria-label="Enviar correo a Carlos Vladislavic"
+            >
+              <i class="ri-mail-line"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-card">
+            <div class="hero-photo-glow"></div>
+
+            <img
+              src="assets/img/foto-perlfil.webp"
+              alt="Carlos Vladislavic, desarrollador Full Stack"
+              width="854"
+              height="1056"
+              fetchpriority="high"
+              decoding="async"
+            />
+
+            <div class="hero-status">
+              <span class="status-dot"></span>
+              <div>
+                <strong>Disponible</strong>
+                <small>Para trabajo y proyectos</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-floating-card hero-card-top">
+            <i class="ri-code-s-slash-line"></i>
+            <div>
+              <strong>Full Stack</strong>
+              <span>Frontend + Backend</span>
+            </div>
+          </div>
+
+          <div class="hero-floating-card hero-card-bottom">
+            <i class="ri-rocket-line"></i>
+            <div>
+              <strong>Productos reales</strong>
+              <span>E-commerce y plataformas web</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Sobre mí</span>
+          <h2>Desarrollo software para resolver problemas reales.</h2>
+          <p>
+            Construyo aplicaciones web modernas priorizando rendimiento,
+            experiencia de usuario y código mantenible.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-description">
+            <p>
+              Soy <strong>Carlos Vladislavic</strong>, desarrollador Full Stack
+              especializado en React, Node.js, Express y MongoDB.
+            </p>
+
+            <p>
+              Desarrollé aplicaciones completas como un e-commerce con Mercado
+              Pago, plataformas web para clientes y herramientas digitales
+              orientadas a acompañar a personas en situaciones complejas.
+            </p>
+
+            <p>
+              Disfruto diseñar productos desde cero, pensar la arquitectura y
+              construir interfaces claras, accesibles y preparadas para crecer.
+            </p>
+
+            <div class="about-buttons">
+              <a href="#portfolio" class="button button-primary">Ver proyectos</a>
+              <a href="#contact" class="button button-secondary">Contactarme</a>
+            </div>
+          </div>
+
+          <div class="about-cards">
+            <article class="about-card">
+              <i class="ri-code-box-line"></i>
+              <h3>+10</h3>
+              <p>Proyectos desarrollados</p>
+            </article>
+
+            <article class="about-card">
+              <i class="ri-stack-line"></i>
+              <h3>Full Stack</h3>
+              <p>Frontend, backend y base de datos</p>
+            </article>
+
+            <article class="about-card">
+              <i class="ri-shopping-bag-3-line"></i>
+              <h3>Lux Store</h3>
+              <p>E-commerce en producción</p>
+            </article>
+
+            <article class="about-card">
+              <i class="ri-shield-check-line"></i>
+              <h3>ControlBet</h3>
+              <p>Producto digital en desarrollo</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tecnologías</span>
+          <h2>Herramientas que utilizo para construir productos.</h2>
+          <p>
+            Mi stack principal está centrado en JavaScript y el ecosistema MERN,
+            acompañado por herramientas de despliegue, integración y control de
+            versiones.
+          </p>
+        </div>
+
+        <div class="skills-groups">
+          <article class="skills-panel">
+            <div class="skills-panel-title">
+              <i class="ri-layout-4-line"></i>
+              <div>
+                <h3>Frontend</h3>
+                <p>Interfaces modernas, responsive y orientadas al usuario.</p>
+              </div>
+            </div>
+
+            <div class="skills-list">
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Vite</span>
+              <span>Responsive Design</span>
+            </div>
+          </article>
+
+          <article class="skills-panel">
+            <div class="skills-panel-title">
+              <i class="ri-server-line"></i>
+              <div>
+                <h3>Backend</h3>
+                <p>APIs, autenticación, lógica de negocio y persistencia.</p>
+              </div>
+            </div>
+
+            <div class="skills-list">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
+              <span>Mongoose</span>
+              <span>JWT</span>
+              <span>REST APIs</span>
+            </div>
+          </article>
+
+          <article class="skills-panel">
+            <div class="skills-panel-title">
+              <i class="ri-tools-line"></i>
+              <div>
+                <h3>Herramientas y servicios</h3>
+                <p>Flujo de trabajo, despliegue e integraciones.</p>
+              </div>
+            </div>
+
+            <div class="skills-list">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Postman</span>
+              <span>Netlify</span>
+              <span>Render</span>
+              <span>Mercado Pago</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Proyectos destacados</span>
+          <h2>Productos reales, no solamente ejercicios.</h2>
+          <p>
+            Estos proyectos representan mejor mi forma de trabajar: diseño,
+            arquitectura, lógica de negocio y experiencia de usuario.
+          </p>
+        </div>
+
+        <div class="featured-projects">
+          <article class="featured-project">
+            <div class="project-media">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="assets/img/dashboard.webp"
+                alt="Dashboard de ControlBet"
+              />
+              <div class="project-state project-state-development">
+                <span></span>
+                En desarrollo
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-heading">
+                <span class="project-type">Plataforma de recuperación</span>
+                <h3>ControlBet</h3>
+              </div>
+
+              <p class="project-description">
+                Aplicación Full Stack orientada a acompañar a personas con
+                problemas de ludopatía mediante seguimiento diario, protección,
+                recuperación guiada, estadísticas y acceso rápido a ayuda.
+              </p>
+
+              <ul class="project-features">
+                <li><i class="ri-check-line"></i> Dashboard de progreso</li>
+                <li><i class="ri-check-line"></i> Centro de recuperación</li>
+                <li><i class="ri-check-line"></i> Protección y modo emergencia</li>
+                <li><i class="ri-check-line"></i> Autenticación con JWT</li>
+              </ul>
+
+              <div class="project-meta">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/Carlos082023/controlbet"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-secondary"
+                >
+                  <i class="ri-github-fill"></i>
+                  Ver GitHub
+                </a>
+
+                <span class="project-notice">
+                  <i class="ri-time-line"></i>
+                  Demo próximamente
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-project featured-project-reverse">
+            <div class="project-media">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="assets/img/luxstore.webp"
+                alt="Página principal de Lux Store"
+              />
+              <div class="project-state project-state-live">
+                <span></span>
+                En producción
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-heading">
+                <span class="project-type">E-commerce MERN</span>
+                <h3>Lux Store</h3>
+              </div>
+
+              <p class="project-description">
+                Tienda online de perfumes y audio con catálogo, variantes de
+                productos, carrito persistente, panel administrativo y pagos
+                integrados con Mercado Pago.
+              </p>
+
+              <ul class="project-features">
+                <li><i class="ri-check-line"></i> Panel de administración</li>
+                <li><i class="ri-check-line"></i> Mercado Pago Checkout Pro</li>
+                <li><i class="ri-check-line"></i> Variantes y control de stock</li>
+                <li><i class="ri-check-line"></i> Diseño responsive</li>
+              </ul>
+
+              <div class="project-meta">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+                <span>Mercado Pago</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://www.luxstoreok.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-primary"
+                >
+                  Ver sitio
+                  <i class="ri-external-link-line"></i>
+                </a>
+
+                <a
+                  href="https://github.com/Carlos082023/luxstore-frontend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-secondary"
+                >
+                  <i class="ri-github-fill"></i>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="other-projects-header">
+          <div>
+            <span class="section-tag">Otros trabajos</span>
+            <h3>Proyectos adicionales</h3>
+          </div>
+
+          <a
+            href="https://github.com/Carlos082023"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+          >
+            Ver todos en GitHub
+            <i class="ri-arrow-right-line"></i>
+          </a>
+        </div>
+
+        <div class="other-projects">
+          <article class="other-project-card">
+            <img src="assets/img/meraky.webp" alt="Sitio web Meraki Trenzas" />
+            <div>
+              <h4>Meraki Trenzas</h4>
+              <p>
+                Sitio profesional para mostrar estilos, recibir consultas y
+                facilitar reservas por WhatsApp.
+              </p>
+              <div class="project-meta">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a
+                href="https://merakitrenzas.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                Ver proyecto
+                <i class="ri-external-link-line"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="other-project-card">
+            <img src="assets/img/tweetify.webp" alt="Aplicación Tweetify" />
+            <div>
+              <h4>Tweetify</h4>
+              <p>
+                Proyecto de red social con publicación de contenido e interfaz
+                inspirada en plataformas sociales.
+              </p>
+              <div class="project-meta">
+                <span>JavaScript</span>
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <a
+                href="https://tweetifyok.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                Ver proyecto
+                <i class="ri-external-link-line"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="other-project-card">
+            <img src="assets/img/clima.webp" alt="Aplicación del clima" />
+            <div>
+              <h4>Aplicación del clima</h4>
+              <p>
+                Consulta meteorológica mediante integración con una API y
+                detección de ubicación.
+              </p>
+              <div class="project-meta">
+                <span>JavaScript</span>
+                <span>API REST</span>
+                <span>CSS</span>
+              </div>
+              <a
+                href="https://clima-app-vladis.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                Ver proyecto
+                <i class="ri-external-link-line"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Contacto</span>
+          <h2>¿Tenés un proyecto o una oportunidad?</h2>
+          <p>
+            Estoy disponible para propuestas laborales, proyectos freelance y
+            colaboraciones. Escribime y conversemos.
+          </p>
+        </div>
+
+        <div class="contact-container">
+          <div class="contact-info">
+            <article class="contact-intro">
+              <span class="availability-pill">
+                <span></span>
+                Disponible para nuevas oportunidades
+              </span>
+              <h3>Construyamos algo útil.</h3>
+              <p>
+                Podés contactarme por correo, LinkedIn o mediante el formulario.
+              </p>
+            </article>
+
+            <div class="contact-item">
+              <i class="ri-map-pin-line"></i>
+              <div>
+                <h4>Ubicación</h4>
+                <p>Vicente López, Buenos Aires, Argentina</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="ri-mail-line"></i>
+              <div>
+                <h4>Correo electrónico</h4>
+                <p>
+                  <a href="mailto:carlosvladislavic@gmail.com">
+                    carlosvladislavic@gmail.com
+                  </a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="ri-linkedin-box-fill"></i>
+              <div>
+                <h4>LinkedIn</h4>
+                <p>
+                  <a
+                    href="https://www.linkedin.com/in/carlos-vladislavic/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Carlos Vladislavic
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="user-name">Nombre</label>
+                <input
+                  id="user-name"
+                  type="text"
+                  name="user_name"
+                  placeholder="Tu nombre"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="user-email">Correo electrónico</label>
+                <input
+                  id="user-email"
+                  type="email"
+                  name="user_email"
+                  placeholder="tu@email.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Asunto</label>
+              <input
+                id="subject"
+                type="text"
+                name="subject"
+                placeholder="¿En qué puedo ayudarte?"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Contame sobre tu propuesta o proyecto..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="button button-primary">
+              Enviar mensaje
+              <i class="ri-send-plane-line"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand-symbol">&lt;CV /&gt;</span>
+            <span class="brand-name">Carlos Vladislavic</span>
+          </a>
+          <p>
+            Desarrollador Full Stack enfocado en construir productos web
+            funcionales, claros y preparados para crecer.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Navegación</h3>
+          <a href="#home">Inicio</a>
+          <a href="#about">Sobre mí</a>
+          <a href="#skills">Tecnologías</a>
+          <a href="#portfolio">Proyectos</a>
+          <a href="#contact">Contacto</a>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Encontrame en</h3>
+          <div class="footer-social">
+            <a
+              href="https://www.linkedin.com/in/carlos-vladislavic/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <i class="ri-linkedin-box-fill"></i>
+            </a>
+            <a
+              href="https://github.com/Carlos082023"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <i class="ri-github-fill"></i>
+            </a>
+            <a
+              href="mailto:carlosvladislavic@gmail.com"
+              aria-label="Correo electrónico"
+            >
+              <i class="ri-mail-line"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="current-year"></span> Carlos Vladislavic.
+          Todos los derechos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script
+    type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+  ></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="javascript.js"></script>
+
+  <script>
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+  </script>
+</body>
+</html>
